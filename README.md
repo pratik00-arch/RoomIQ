@@ -4,6 +4,8 @@ React + Vite website with Firebase (Authentication, Firestore, optional Storage)
 Two separate logins (tenant and house owner), live data everywhere, real maps (OpenStreetMap), real-time chat,
 tour bookings, reviews and roommate matching. Everything runs on Firebase's free Spark plan by default.
 
+**Live demo:** [https://roomiq-uhd4.vercel.app](https://roomiq-uhd4.vercel.app/)
+
 ## What is inside
 
 | Area | Pages |
